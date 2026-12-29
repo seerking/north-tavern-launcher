@@ -1,0 +1,134 @@
+{
+  "name": "Project Reforged WotLK",
+  "version": "1.7.2",
+  "updated_at": "2026-12-24",
+  "base_url": "https://wow-hd.0910.men/",
+  "modules": [
+    {
+      "key": "patch-a",
+      "name": "Patch-A 角色与 NPC (HD)",
+      "file": "patch-A.mpq",
+      "version": "1.5.8",
+      "category": "核心",
+      "description": "核心玩家角色与 NPC 高清模型，是生物与直立兽人模块的基础。",
+      "url": "",
+      "sha256": "",
+      "size_bytes": 2741815296,
+      "requires": [],
+      "bundle_with": [],
+      "rev": 1
+    },
+    {
+      "key": "patch-c",
+      "name": "Patch-C 生物模型",
+      "file": "patch-C.mpq",
+      "version": "1.7.2",
+      "category": "核心",
+      "description": "高清怪物与生物模型（依赖 Patch-A）。",
+      "url": "",
+      "sha256": "",
+      "size_bytes": 2627837952,
+      "requires": [
+        "patch-a"
+      ],
+      "bundle_with": [],
+      "rev": 1
+    },
+    {
+      "key": "patch-b",
+      "name": "Patch-B 建筑模型",
+      "file": "patch-B.mpq",
+      "version": "1.7.0",
+      "category": "环境套装",
+      "description": "建筑与城市结构高清化（必须与 D + E 一起启用）。",
+      "url": "",
+      "sha256": "",
+      "size_bytes": 2041366528,
+      "requires": [],
+      "bundle_with": [
+        "patch-d",
+        "patch-e"
+      ],
+      "rev": 1
+    },
+    {
+      "key": "patch-d",
+      "name": "Patch-D 世界装饰物",
+      "file": "patch-D.mpq",
+      "version": "1.7.2",
+      "category": "环境套装",
+      "description": "树木、道具与世界装饰物高清化（必须与 B + E 一起启用）。",
+      "url": "",
+      "sha256": "",
+      "size_bytes": 3339616256,
+      "requires": [],
+      "bundle_with": [
+        "patch-b",
+        "patch-e"
+      ],
+      "rev": 1
+    },
+    {
+      "key": "patch-e",
+      "name": "Patch-E 环境与远景雾效",
+      "file": "patch-E.mpq",
+      "version": "1.7.2",
+      "category": "环境套装",
+      "description": "地表贴图高清化 + 雾气推远（必须与 B + D 一起启用）。",
+      "url": "",
+      "sha256": "",
+      "size_bytes": 2171496448,
+      "requires": [],
+      "bundle_with": [
+        "patch-b",
+        "patch-d"
+      ],
+      "rev": 1
+    },
+    {
+      "key": "patch-g",
+      "name": "Patch-G 装备与武器",
+      "file": "patch-G.mpq",
+      "version": "1.6.2",
+      "category": "核心",
+      "description": "武器与装备模型/贴图高清化。",
+      "url": "",
+      "sha256": "",
+      "size_bytes": 3389939712,
+      "requires": [],
+      "bundle_with": [],
+      "rev": 1
+    },
+    {
+      "key": "patch-m",
+      "name": "Patch-M 地图与加载界面",
+      "file": "patch-M.mpq",
+      "version": "1.5.0",
+      "category": "可选",
+      "description": "高清世界地图与加载画面。",
+      "url": "",
+      "sha256": "",
+      "size_bytes": 2892496896,
+      "requires": [],
+      "bundle_with": [],
+      "rev": 1
+    },
+    {
+      "key": "patch-z",
+      "name": "Patch-Z 综合增强包 (I+P+U+N)",
+      "file": "patch-Z.mpq",
+      "version": "1.7.2",
+      "category": "核心",
+      "description": "已合并界面增强(I)、法术粒子(P)、直立兽人(U)、更暗夜晚(N)，规避 WoW 3.3.5a MPQ 数量上限崩溃问题（依赖 A + C）。",
+      "url": "",
+      "sha256": "290515ec61f1652531951bd8e8198a83dfc7fe943bcd1e715fadd2fc83993a19",
+      "size_bytes": 543136142,
+      "requires": [
+        "patch-a",
+        "patch-c"
+      ],
+      "bundle_with": [],
+      "rev": 1
+    }
+  ]
+}

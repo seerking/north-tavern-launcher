@@ -1,0 +1,31 @@
+name: build
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - name: Decode image assets
+        shell: pwsh
+        run: |
+          foreach ($f in 'NorthTavernIcon.png','app.ico','hero-dk.jpg') {
+            [IO.File]::WriteAllBytes("src/$f", [Convert]::FromBase64String((Get-Content "src/$f.b64" -Raw)))
+          }
+      - name: Build
+        run: dotnet build src/launcher.csproj -c Release
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: NorthTavernLauncher
+          path: src/bin/Release/net48/北境酒馆登录器.exe
+          if-no-files-found: error

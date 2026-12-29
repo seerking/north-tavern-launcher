@@ -1,0 +1,16 @@
+bin/
+obj/
+*.exe
+*.pdb
+*.dll
+*.user
+.vs/
+launcher.ini
+sync-login.dat
+sync-upload-state.json
+sync-upload-pending.zip
+src/NorthTavernIcon.png
+src/app.ico
+src/hero-dk.jpg
+AUDIT.md
+SIGNPATH-APPLICATION.md

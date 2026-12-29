@@ -1,0 +1,103 @@
+{
+  "name": "北境酒馆精选插件",
+  "version": "1.2.9",
+  "updated_at": "2026-12-28",
+  "addons": [
+    {
+      "key": "dungeonclear",
+      "name": "副本领航 DungeonClear（坦克带队通关 · 中文版）",
+      "version": "v3.6.8-zhCN",
+      "category": "机器人控制",
+      "description": "配合服务端 mod-dungeon-clear 自动通关模块使用（国服词汇汉化）：提供开启 / 关闭 / 跳过 / 暂停、开怪模式切换（火车王 / 稳扎稳打 / 动态节奏）、通用副本策略开关与副本首领列表（首领名已汉化，面板只显示真首领）。",
+      "url": "https://wow-dl.0910.men/downloads/DungeonClear-v3.6.8-zhCN.zip",
+      "size_bytes": 209323,
+      "folders": "DungeonClear",
+      "rev": 6,
+      "sha256": "cd01ef3cf3f880f3136e2b87563eacb4c87a8c998f2ce856fb52e3d51ff4277a"
+    },
+    {
+      "key": "muster",
+      "name": "Muster（机器人控制 · 中文版）",
+      "version": "v0.2.5",
+      "category": "机器人控制",
+      "description": "专为 WoW 3.3.5a + mod-playerbots 打造的机器人管理面板（内置简体中文）：一键组建 5/10/25/40 人本，统一发指令、调策略，游戏内输入 /muster 开启。命令栏含 ElvUI 风格文字方格皮肤（主窗口右下角可在原版图标/文字方格间切换），二级菜单点选命令后自动收起。",
+      "url": "https://wow-dl.0910.men/downloads/Muster-v0.2.5-zhCN.zip",
+      "size_bytes": 48731,
+      "folders": "Muster",
+      "rev": 6,
+      "sha256": "74fb8c98b90f6277feee48d0524aa0efe08f2980285a7cb2c5db8360b7eb7b6c"
+    },
+    {
+      "key": "sarychui",
+      "name": "SarychUI（中文精修版）",
+      "version": "1.5.3-zhCN",
+      "category": "界面整合",
+      "description": "现代极简风格 3.3.5a 界面整合插件，精修 90+ 处机翻为魔兽标准术语，修复首页排版重叠，并汉化聊天轮盘默认短语。1.5.3 版保留出售灰色物品俄语汉化与个人资源条宽度强制缩到84。",
+      "url": "https://wow-dl.0910.men/downloads/SarychUI-zhCN.zip",
+      "size_bytes": 17939926,
+      "folders": "SarychUI",
+      "rev": 8,
+      "sha256": "4b1d2b597d492f16a568d0efe24cda60c37a3c25017a69e89ffab612da4ccc16"
+    },
+    {
+      "key": "questie-335",
+      "name": "Questie-335（任务追踪）",
+      "version": "3.3.5a",
+      "category": "任务导航",
+      "description": "现代化任务追踪与导航插件，在大地图与小地图上直接标注可接任务感叹号、任务怪刷新点与掉落率，稳定兼容中文客户端。",
+      "url": "https://wow-dl.0910.men/downloads/Questie-335.zip",
+      "size_bytes": 33298525,
+      "folders": "Questie-335",
+      "rev": 1,
+      "sha256": "198661c79547fc426278a085705f159eab7b22d4b2cbde49d4d5bed0c9b55d90"
+    },
+    {
+      "key": "advancedmaps",
+      "name": "高级地图 Advanced Maps（地图导航 · 中文版）",
+      "version": "v1.00-zhCN.2",
+      "category": "任务导航",
+      "description": "Frosty Zugbonk Advanced Maps v1.00 简体中文版：副本地图自动切层，标记入口、首领、稀有生物、训练师、服务与传送航线。已固化 SarychUI / Questie 兼容：副本内按 M 打开高级地图，副本外按 M 显示暴雪原版世界地图，Alt+M 随时打开高级地图。本次修复汉化误伤导致的界面按钮与贴图路径问题。",
+      "url": "https://wow-dl.0910.men/downloads/AdvancedMaps-v1.00-zhCN.zip",
+      "size_bytes": 32974687,
+      "folders": "Frosty_Zugbonk_AdvancedMaps",
+      "rev": 1,
+      "sha256": "58719996beee877e8e882c989e7eb661df4fd80bc82f36ff0b6e8601570361d1"
+    },
+    {
+      "key": "skada",
+      "name": "Skada（战斗统计 · 中文版）",
+      "version": "v1.8.87",
+      "category": "战斗统计",
+      "description": "伤害、治疗、仇恨统计，自带简体中文。游戏内输入 /skada 打开设置，可切换统计类型与窗口。",
+      "url": "https://wow-dl.0910.men/downloads/Skada-v1.8.87-zhCN.zip",
+      "size_bytes": 967582,
+      "folders": "Skada",
+      "rev": 1,
+      "sha256": "b731749bf1e4170ea09c621143460eb1f0cada9bef8717e57a5dd725fc8eff60"
+    },
+    {
+      "key": "gtfo",
+      "name": "GTFO（副本报警 · 中文版）",
+      "version": "v2.5.3-zhCN.1",
+      "category": "副本报警",
+      "description": "站在有害地面效果里时声音报警，提醒立刻躲开。设置界面已汉化，游戏内输入 /gtfo 打开。",
+      "url": "https://wow-dl.0910.men/downloads/GTFO-v2.5.3-zhCN.zip",
+      "size_bytes": 310702,
+      "folders": "GTFO",
+      "rev": 1,
+      "sha256": "e5fab212fd92634e68ae31c55e92ef81a5ce5bcf38a40d34166c0596ac320759"
+    },
+    {
+      "key": "postal",
+      "name": "Postal（邮箱增强 · 中文版）",
+      "version": "v3.3.2",
+      "category": "邮箱增强",
+      "description": "增强邮箱：一键收取附件与金币、批量寄送、收件人自动补全。自带简体中文。",
+      "url": "https://wow-dl.0910.men/downloads/Postal-v3.3.2-zhCN.zip",
+      "size_bytes": 66168,
+      "folders": "Postal",
+      "rev": 1,
+      "sha256": "75eb0c172fe4b8669d9e3be5ae50d912ece1a19c799601528194232042814314"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>北境酒馆登录器</AssemblyName>
+    <RootNamespace>NorthTavern</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <CheckForOverflowUnderflow>True</CheckForOverflowUnderflow>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="NorthTavernIcon.png">
+      <LogicalName>NorthTavernIcon.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="hero-dk.jpg">
+      <LogicalName>hero-banner.jpg</LogicalName>
+    </EmbeddedResource>
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="System.Security" />
+  </ItemGroup>
+</Project>
