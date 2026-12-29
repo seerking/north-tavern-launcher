@@ -24,6 +24,10 @@ GitHub Actions（`.github/workflows/build.yml`）在 Windows runner 上构建并
 
 官方发布版下载：https://wow.0910.men （下载页）。登录器无代码签名证书（证书收费较高，个人项目承担不了），Windows Defender 可能误报为木马，属误报；介意的话可自行从源码构建。
 
+## Code signing policy
+
+Free code signing provided by SignPath.io, certificate by SignPath Foundation. See [CODE_SIGNING_POLICY.md](CODE_SIGNING_POLICY.md). Application pending; current releases are unsigned.
+
 ## 配置说明
 
 源码中的服务器地址为占位符 `your-server.example.com`，自建部署时请替换为自己的服务器域名；官方发布版使用 wow.0910.men 的服务地址。
